@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/><stop offset="0.5" stop-color="#11152b"/><stop offset="1" stop-color="#0a0d1a"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.84" cy="0.04" r="0.58">
+      <stop offset="0" stop-color="#ffb84d" stop-opacity="0.28"/><stop offset="1" stop-color="#ffb84d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.04" cy="1" r="0.55">
+      <stop offset="0" stop-color="#8b7cff" stop-opacity="0.28"/><stop offset="1" stop-color="#8b7cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffb84d"/><stop offset="0.55" stop-color="#ff8a3d"/><stop offset="1" stop-color="#ffd98a"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <style>
+      .sans{font-family:'DejaVu Sans',Arial,sans-serif}
+      .eyebrow{font-size:21px;font-weight:700;letter-spacing:5px;fill:#ffb84d}
+      .tag{font-size:15px;font-weight:600;fill:#a8b0c2;letter-spacing:1px}
+      .h1{font-size:76px;font-weight:800;letter-spacing:-2px;fill:#f6f1e7}
+      .h1g{font-size:76px;font-weight:800;letter-spacing:-2px;fill:url(#gold)}
+      .sub{font-size:24px;fill:#a8b0c2}
+      .statn{font-size:36px;font-weight:800;letter-spacing:-1px}
+      .statl{font-size:16px;fill:#a8b0c2}
+      .statr{fill:#ffffff;fill-opacity:0.05;stroke:#ffffff;stroke-opacity:0.12}
+      .card{fill:#ffffff;fill-opacity:0.055;stroke:#ffffff;stroke-opacity:0.14}
+      .vvoice{font-size:24px;font-weight:700;fill:#f6f1e7}
+      .vdesc{font-size:15px;fill:#a8b0c2}
+      .cap{font-size:17px;font-weight:700;letter-spacing:4px;fill:#a8b0c2}
+      .foot{font-size:16px;fill:#8d96aa;letter-spacing:1px}
+    </style>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <rect width="1600" height="900" fill="url(#glow1)"/>
+  <rect width="1600" height="900" fill="url(#glow2)"/>
+
+  <circle cx="92" cy="66" r="9" fill="#ffb84d"/>
+  <text x="114" y="74" class="sans eyebrow">LA-ONLY · ICONOSTASIS · ИКОНКИ</text>
+  <rect x="1126" y="42" width="390" height="44" rx="22" fill="none" stroke="#ffffff" stroke-opacity="0.18"/>
+  <text x="1321" y="70" class="sans tag" text-anchor="middle">18.12.2026 · ИНЖЕНЕРИЯ ИИ-ТРУДА</text>
+
+  <text x="84" y="188" class="sans h1">Иконки для стора:</text>
+  <text x="84" y="272" class="sans h1g">iconostasis</text>
+  <text x="86" y="334" class="sans sub" font-size="24">Make app icon for store simple. Again and again. And again.</text>
+  <text x="86" y="368" class="sans sub" font-size="24">Утилита для простой и повторяемой генерации иконок приложений.</text>
+
+  <rect x="84" y="410" width="338" height="150" rx="18" class="statr"/>
+  <text x="110" y="472" class="sans statn" fill="#ffb84d" font-size="36">App icon</text>
+  <text x="110" y="508" class="sans statl" font-size="16">иконка приложения</text>
+  <text x="110" y="532" class="sans statl" font-size="16">просто и повторяемо</text>
+  <rect x="446" y="410" width="338" height="150" rx="18" class="statr"/>
+  <text x="472" y="472" class="sans statn" fill="#4fd1ff" font-size="36">Store</text>
+  <text x="472" y="508" class="sans statl" font-size="16">подготовка для магазина</text>
+  <text x="472" y="532" class="sans statl" font-size="16">нужные размеры</text>
+  <rect x="808" y="410" width="338" height="150" rx="18" class="statr"/>
+  <text x="834" y="472" class="sans statn" fill="#7cf0b3" font-size="33">Again &amp; again</text>
+  <text x="834" y="508" class="sans statl" font-size="16">массово и быстро</text>
+  <text x="834" y="532" class="sans statl" font-size="16">без ручной возни</text>
+  <rect x="1170" y="410" width="338" height="150" rx="18" class="statr"/>
+  <text x="1196" y="472" class="sans statn" fill="#b8adff" font-size="36">CLI</text>
+  <text x="1196" y="508" class="sans statl" font-size="16">локальный инструмент</text>
+  <text x="1196" y="532" class="sans statl" font-size="16">повторяемые результаты</text>
+
+  <text x="86" y="608" class="sans cap">ЧТО ВНУТРИ</text>
+  <rect x="84" y="636" width="464" height="112" rx="16" class="card"/>
+  <rect x="104" y="662" width="6" height="60" rx="3" fill="#ffb84d"/>
+  <text x="130" y="682" class="sans vvoice" font-size="24">Простота</text>
+  <text x="130" y="714" class="sans vdesc" font-size="15">один сценарий — одна команда</text>
+  <rect x="564" y="636" width="464" height="112" rx="16" class="card"/>
+  <rect x="584" y="662" width="6" height="60" rx="3" fill="#8fe3ff"/>
+  <text x="610" y="682" class="sans vvoice" font-size="24">Повторяемость</text>
+  <text x="610" y="714" class="sans vdesc" font-size="13">одинаковый результат при каждом запуске</text>
+  <rect x="1044" y="636" width="464" height="112" rx="16" class="card"/>
+  <rect x="1064" y="662" width="6" height="60" rx="3" fill="#c3b6ff"/>
+  <text x="1090" y="682" class="sans vvoice" font-size="24">Для стора</text>
+  <text x="1090" y="714" class="sans vdesc" font-size="15">готовые ассеты для витрины</text>
+
+  <rect x="84" y="782" width="1424" height="62" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="796" y="820" class="sans" font-size="18" font-weight="700" fill="#f6f1e7" text-anchor="middle">Иконка приложения — не творческий подвиг, а конвейер</text>
+
+  <text x="84" y="878" class="sans foot">ИНЖЕНЕРИЯ ИИ-ТРУДА · AI LABOR ENGINEERING</text>
+  <text x="1516" y="878" class="sans foot" text-anchor="end">la-only/iconostasis</text>
+</svg>

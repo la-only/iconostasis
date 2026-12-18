@@ -1,3 +1,5 @@
+![iconostasis — обложка](docs/assets/cover.png)
+
 ![PyPI - Python Version](https://img.shields.io/pypi/pyversions/iconostasis)
 ![PyPI](https://img.shields.io/pypi/v/iconostasis)
 
